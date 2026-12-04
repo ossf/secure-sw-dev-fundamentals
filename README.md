@@ -8,16 +8,15 @@ This course is overseen by the [Open Source Security Foundation (OpenSSF) Best P
 
 ## If you want to LEARN
 
-If you want to *learn*, you're in the *wrong place*.
-
-Instead, *please* go to the
+If you want to *learn* from the course,
+*please* go to the
 **[Developing Secure Software (LFD121) entry page](https://training.linuxfoundation.org/training/developing-secure-software-lfd121/)**
 so you can learn how to develop secure software.
 It's free, and its certificate of completion is free.
 
-The [OpenSSF page about this course](https://openssf.org/training/courses/) provides some broader context about the course.
+The [OpenSSF page about this course](https://openssf.org/training/courses/) provides some broader context about the course. Historically this learning material was also available via edX.
 
-Historically this learning material was also available via edX.
+You can also [see the "Developing Secure Software" (LFD121) material as a document](https://lfd121.openssf.org/lfd121)**.
 
 ## This repository is for maintaining the course content
 
@@ -28,7 +27,7 @@ useful repository for you.
 
 If you see something in the course content that you think should be changed, please **[file an issue](https://github.com/ossf/secure-sw-dev-fundamentals/issues)** or (even better) **[create a pull request](https://github.com/ossf/secure-sw-dev-fundamentals/pulls)**.
 
-Please see **[Developing Secure Software (LFD121) content in Markdown format](docs/lfd121.md)** for the main **text** content of the course (in this repository). The text embeds references to images that are also in this repository.
+Please see **[Developing Secure Software (LFD121) content in Markdown format](docs/lfd121.md)** for the main **text** content of the course (in this repository) that you can edit. The text embeds references to images that are also in this repository.
 
 The course as delivered includes some videos.
 Those files are very large, so they aren't stored in this repository.
